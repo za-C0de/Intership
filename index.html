@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header class="editor">
+        <div class="titlebar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="filename mono">Biplov Tumbapo — portfolio</span>
+            <nav class="tabs" id="tabs">
+                <a href="#about" data-tab="about" class="active">about</a>
+                <a href="#skills" data-tab="skills">skills</a>
+                <a href="#contact" data-tab="contact">contact</a>
+                <span class="tab-underline"></span>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="border-top: none;">
+            <div class="hero-text">
+                <div class="prompt-line"><span class="prompt-symbol">$</span>whoami</div>
+                <h1>Biplov<span class="cursor"></span></h1>
+                <p class="role">Frontend Developer &mdash; <span class="accent-word">HTML</span> &amp; <span
+                        class="accent-word">CSS</span></p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn primary">Get in touch</a>
+                    <a href="#skills" class="btn">View skills</a>
+                </div>
+            </div>
+            <img src="img/profile3.jpeg" alt="Biplov Tumbapo" class="hero-img">
+        </section>
+
+        <section id="about">
+            <div class="section-label">01 · about-me</div>
+            <h2>About Me</h2>
+            <div class="about-text">
+                <p>I'm a <strong>3rd-year Computer Science student</strong> and a <strong>self-taught frontend
+                        developer</strong>, with about two years of hands-on practice turning designs into working
+                    interfaces.</p>
+
+                <p>I've been learning and building projects with <strong>React</strong> and <strong>TypeScript</strong>,
+                    focusing on creating functional and user-friendly interfaces. I'm always working on new projects
+                    to improve my skills and learn something new along the way.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="section-label">02 · skills</div>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-name">HTML &amp; CSS</div>
+                    <div class="skill-tag">Semantic, responsive</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-tag">ES6+ & modern JavaScript</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">React</div>
+                    <div class="skill-tag">Component architecture</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Tailwind CSS</div>
+                    <div class="skill-tag">Utility-first CSS</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Next.js</div>
+                    <div class="skill-tag">React framework</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">TypeScript</div>
+                    <div class="skill-tag">Type-safe JS</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Git &amp; GitHub</div>
+                    <div class="skill-tag">Version control</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Responsive Design</div>
+                    <div class="skill-tag">Mobile-first</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-label">03 · contact</div>
+            <h2>Contact</h2>
+            <div class="contact-box">
+                <div class="mono-comment">/* reach out through any of these */</div>
+                <div class="contact-links">
+                    <a href="mailto:your.email@example.com"><span class="key mono">email</span>
+                        limbubiplove708@gmail.com</a>
+                    <a href="https://github.com/za-C0de" target="_blank" rel="noopener"><span
+                            class="key mono">github</span>https://github.com/za-C0de</a>
+                    <a href="https://linkedin.com/in/biplovTumbapo" target="_blank" rel="noopener"><span
+                            class="key mono">linkedin</span> linkedin.com/in/biplovTumbapo</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 &mdash; built with HTML, CSS &amp; a little JetBrains Mono.simple and clean single page portfolio
+        <span class="footerTitle">@fun2code youtube</span>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
